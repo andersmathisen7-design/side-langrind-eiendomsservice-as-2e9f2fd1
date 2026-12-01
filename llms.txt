@@ -1,0 +1,15 @@
+# Langrind Eiendomsservice AS
+
+- Bransje: Beplantning av hager og parkanlegg
+- Sted: Bjørnemyr
+- E-post: post@langrindeiendom.no
+- Telefon: 954 54 947
+
+## Tjenester
+
+- Beplantning av hager: Beplantning av private hager, tilpasset stedet og hvordan du vil bruke uterommet.
+- Beplantning av parkanlegg: Beplantning av parkanlegg og større grøntanlegg som skal tåle bruk og glede mange.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
